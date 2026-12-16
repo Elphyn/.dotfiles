@@ -160,6 +160,27 @@
                     "id": "Battery",
                     "showNoctaliaPerformance": false,
                     "showPowerProfiles": false
+                },
+                {
+                    "defaultSettings": {
+                        "colorHistory": [
+                        ],
+                        "detectedRecorder": "",
+                        "filenameFormat": "",
+                        "gifMaxSeconds": 30,
+                        "installedLangs": [
+                            "eng"
+                        ],
+                        "paletteColors": [
+                        ],
+                        "recordCopyToClipboard": false,
+                        "recordSkipConfirmation": false,
+                        "screenshotPath": "",
+                        "selectedOcrLang": "eng",
+                        "transAvailable": false,
+                        "videoPath": ""
+                    },
+                    "id": "plugin:screen-toolkit"
                 }
             ]
         }
@@ -188,15 +209,15 @@
         ]
     },
     "colorSchemes": {
-        "darkMode": true,
+        "darkMode": false,
         "generationMethod": "content",
         "manualSunrise": "06:30",
         "manualSunset": "18:30",
         "monitorForColors": "",
-        "predefinedScheme": "Rose Pine",
+        "predefinedScheme": "Catppuccin",
         "schedulingMode": "off",
-        "syncGsettings": true,
-        "useWallpaperColors": true
+        "syncGsettings": false,
+        "useWallpaperColors": false
     },
     "controlCenter": {
         "cards": [
@@ -434,17 +455,17 @@
         "bluetoothRssiPollIntervalMs": 60000,
         "bluetoothRssiPollingEnabled": false,
         "disableDiscoverability": false,
-        "networkPanelView": "wifi",
-        "wifiDetailsViewMode": "grid"
+        "networkPanelView": "ethernet",
+        "wifiDetailsViewMode": "list"
     },
     "nightLight": {
         "autoSchedule": false,
         "dayTemp": "6500",
-        "enabled": false,
+        "enabled": true,
         "forced": false,
         "manualSunrise": "07:30",
-        "manualSunset": "19:30",
-        "nightTemp": "2786"
+        "manualSunset": "23:00",
+        "nightTemp": "1999"
     },
     "noctaliaPerformance": {
         "disableDesktopWidgets": true,
@@ -612,10 +633,6 @@
             {
                 "enabled": true,
                 "id": "steam"
-            },
-            {
-                "enabled": true,
-                "id": "emacs"
             }
         ],
         "enableUserTheming": false

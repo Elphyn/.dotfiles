@@ -96,15 +96,51 @@
   (setq org-capture-templates
         '(("i" "Refile" entry
            (file "~/org/refile.org")
-           "* %?\n:PROPERTIES:\n:CAPTURED: %U\n:END:")))
+           "* %?\n:PROPERTIES:\n:CAPTURED: %U\n:END:")
+
+          ("d" "Deadlock thought" entry
+           (file+headline "~/org/hobby/deadlock.org" "Inbox")
+           "* %^{Topic}\n:PROPERTIES:\n:DATE: %<%Y-%m-%d>\n:END:\n\n%?"
+           :jump-to-captured t)
+
+          ("g" "Deadlock game review" entry
+           (file+headline "~/org/hobby/deadlock.org" "Game Reviews")
+           "** %<%Y-%m-%d> - Pocket - %^{KDA}\n:PROPERTIES:\n:RANK: %^{Rank}\n:END:\n\nObservations:\n%?\n\nDeaths:\n-\n\nSomething to work on:\n-\n"
+           :jump-to-captured t)
+
+          ("G" "Deadlock learning objective" entry
+           (file+headline "~/org/hobby/deadlock.org" "Learning Objectives")
+           "** %^{Objective}\n:PROPERTIES:\n:ADDED: %<%Y-%m-%d>\n:END:\n\nWhat I am trying to achieve:\n-\n\nWhy this matters:\n-\n\n*** Unfiltered thoughts\n%?"
+           :jump-to-captured t)))
 
   (map! :leader
         :desc "Open refile org file"
         "o i" (lambda () (interactive) (org-capture nil "i")))
+
   (map! :leader
         :desc "Open inbox file"
         "o I" (lambda () (interactive)
-                (find-file "~/org/refile.org"))))
+                (find-file "~/org/refile.org")))
+
+  (map! :leader
+        :desc "Open Deadlock org file"
+        "o D" (lambda () (interactive)
+                (find-file "~/org/hobby/deadlock.org")))
+
+  (map! :leader
+        :desc "New Deadlock thought"
+        "o d" (lambda () (interactive)
+                (org-capture nil "d")))
+
+  (map! :leader
+        :desc "New Deadlock game review"
+        "o g" (lambda () (interactive)
+                (org-capture nil "g")))
+
+  (map! :leader
+        :desc "New Deadlock learning objective"
+        "o G" (lambda () (interactive)
+                (org-capture nil "G"))))
 
 
 ;; Treesitter for TS/TSX

@@ -1,10 +1,17 @@
 hl.on("hyprland.start", function()
 	hl.exec_cmd("/usr/bin/emacs --daemon")
-	hl.exec_cmd("qs -c noctalia-shell --no-duplicate")
+	--	hl.exec_cmd("qs -c noctalia-shell --no-duplicate")
+
 	hl.exec_cmd("easyeffects --gapplication-service")
+	hl.exec_cmd("noctalia")
 	hl.exec_cmd("wl-paste --type text --watch cliphist store")
 	hl.exec_cmd("wl-paste --type image --watch cliphist store")
 end)
+
+-- hl.monitor({ output = "DP-1", mode = "2560x1440@180", position = "auto", scale = 1 })
+-- hl.monitor({ output = "DP-2", mode = "2560x1440@180", position = "auto", scale = 1 })
+
+-- hl.monitor({ output = "eDP-1", disabled = true })
 
 hl.config({
 	input = {
@@ -49,6 +56,7 @@ hl.config({
 		focus_on_activate = true,
 		anr_missed_pings = 3,
 		on_focus_under_fullscreen = 1,
+		vrr = 1,
 	},
 	xwayland = {
 		force_zero_scaling = true,
@@ -58,3 +66,4 @@ hl.config({
 require("binds")
 require("rules")
 require("animations")
+require("monitors")

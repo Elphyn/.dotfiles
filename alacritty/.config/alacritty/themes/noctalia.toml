@@ -1,68 +1,33 @@
-[colors.primary]
-background = '#131312'
-foreground = '#e5e2df'
- 
-[colors.cursor]
-text = '#e5e2df'
-cursor = '#c6c7bd' 
- 
-[colors.vi_mode_cursor]
-text = '#131312'
-cursor = '#c2cab2' 
- 
-[colors.search.matches]
-foreground = '#454840' 
-background = '#b7cbc4' 
- 
-[colors.search.focused_match]
-foreground = '#454840' 
-background = '#c2cab2' 
- 
-[colors.footer_bar]
-foreground = '#454840' 
-background = '#e5e2df' 
- 
-[colors.hints.start]
-foreground = '#454840' 
-background = '#c6c7bc' 
- 
-[colors.hints.end]
-foreground = '#454840' 
-background = '#c6c7bc' 
- 
-[colors.selection]
-text = '#131312'
-background = '#c2cab2'
- 
- 
-[colors.normal]
-black = '#181818' 
-red = '#ffb4ab' 
-green = '#c2cab2' 
-yellow = '#5a614e' 
-blue = '#c2cab2' 
-magenta = '#b7cbc4' 
-cyan = '#c6c7bc' 
-white = '#BAC2DE' 
- 
- 
+# Colors (Noctalia)
+
 [colors.bright]
-black = '#585B70' 
-red = '#F38BA8' 
-green = '#A6E3A1' 
-yellow = '#F9E2AF' 
-blue = '#89B4FA' 
-magenta = '#F5C2E7' 
-cyan = '#94E2D5' 
-white = '#A6ADC8' 
- 
- 
-[colors.dim]
-black = '#45475A' 
-red = '#F38BA8' 
-green = '#A6E3A1' 
-yellow = '#F9E2AF' 
-blue = '#89B4FA' 
-magenta = '#F5C2E7' 
-cyan = '#94E2D5' 
-white = '#BAC2DE' 
+black = '#626880'
+blue = '#7b9ef0'
+cyan = '#5abfb5'
+green = '#8ec772'
+magenta = '#f2a4db'
+red = '#e67172'
+white = '#b5bfe2'
+yellow = '#d9ba73'
+
+[colors.cursor]
+cursor = '#f2d5cf'
+text = '#303446'
+
+[colors.normal]
+black = '#51576d'
+blue = '#8caaee'
+cyan = '#81c8be'
+green = '#a6d189'
+magenta = '#f4b8e4'
+red = '#e78284'
+white = '#a5adce'
+yellow = '#e5c890'
+
+[colors.primary]
+background = '#303446'
+foreground = '#c6d0f5'
+
+[colors.selection]
+background = '#626880'
+text = '#c6d0f5'

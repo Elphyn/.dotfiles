@@ -10,16 +10,16 @@ hl.window_rule({
 	no_initial_focus = true,
 })
 
-hl.window_rule({
-	name = "steam-launcher-fixer",
-	match = {
-		title = "Sign in to Steam",
-	},
-	workspace = steamWorkspace,
-	no_initial_focus = true,
-	no_focus = true,
-	no_follow_mouse = true,
-})
+-- hl.window_rule({
+-- 	name = "steam-launcher-fixer",
+-- 	match = {
+-- 		title = "Sign in to Steam",
+-- 	},
+-- 	workspace = steamWorkspace,
+-- 	no_initial_focus = true,
+-- 	no_focus = true,
+-- 	no_follow_mouse = true,
+-- })
 
 hl.window_rule({
 	name = "Steam games on a special workspace",
